@@ -1,0 +1,1 @@
+{ "name": "turn-timer", "version": "0.2.0", "description": "Band above the prompt timing each prompt live, with a short history of recent durations", "types": "./types/index.d.ts" }

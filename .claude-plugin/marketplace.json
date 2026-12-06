@@ -1,0 +1,5 @@
+{
+  "name": "turn-timer",
+  "owner": { "name": "RIgen9-ui" },
+  "plugins": [{ "name": "turn-timer", "source": "./" }]
+}
